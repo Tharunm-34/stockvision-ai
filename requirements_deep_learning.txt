@@ -1,0 +1,2 @@
+# Install only if you want to use the LSTM/GRU Deep Learning module
+tensorflow>=2.20

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# SQLite databases & journals (never commit user credentials/data)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Streamlit secrets (SMTP credentials, API keys)
+.streamlit/secrets.toml
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
